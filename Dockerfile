@@ -10,8 +10,8 @@ RUN apk add --no-cache maven && \
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 COPY --from=builder /app/target/notificationslib-*.jar app.jar
-ENV TELEGRAM_BOT_TOKEN="8321698583:AAHbSOqhhI4D-xB6VDwAImK8ltC3vhci2Tw"
-ENV TELEGRAM_DEFAULT_CHAT_ID="5024243271"
+ENV TELEGRAM_BOT_TOKEN="CHANGE_ME"
+ENV TELEGRAM_DEFAULT_CHAT_ID="CHANGE_ME"
 
 # Create a convenience script 'notify' so you can just type 'notify send ...'
 RUN echo '#!/bin/sh' > /usr/bin/notify && \
